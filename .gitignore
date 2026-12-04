@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# flutter / android
+.dart_tool/
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.iml
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
