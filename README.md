@@ -10,7 +10,7 @@ An ESP32 smart door lock with RFID, keypad and a Flutter app. The app and the lo
 - "Lock offline" detection in the app (MQTT Last Will)
 
 ## Preview
-<img src="docs/project.jpg" alt="Smart Door Lock" width="500" height="400">
+<img src="docs/project.jpg" alt="Smart Door Lock" width="500">
 
 ## Hardware
 ESP32 DevKit (WROOM-32), RC522 RFID reader, 4×4 keypad, 16×2 I2C LCD, MG90S servo, green/red/yellow LEDs (+ 220 Ω), active buzzer, 5 V 2 A supply. (An optional 470 µF capacitor across 5 V and GND next to the servo helps if the ESP32 resets when the servo moves.)
